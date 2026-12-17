@@ -1,0 +1,395 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-image: url("images/index_bg.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+
+/* začátek header */
+
+.titulek {
+    text-align: center;
+    margin-top: 30px;
+    color: rgb(255, 255, 255);
+    font-size: 50px;
+
+    }
+
+.uvodniramecek {
+    border: 2px solid white;
+    padding: 25px;
+    margin: 50px auto;
+    max-width: 800px;
+    background-color: rgba(0, 0, 0, 0.9);
+    border-radius: 12px;
+    text-align: center;
+}
+   
+
+    /* titulek pro HALF LIFE */
+.titulek2 {
+    text-align: center;
+    margin-top: 30px;
+    color: rgb(0, 0, 0);
+    font-size: 50px;
+
+    }
+
+
+/* konec headeru */
+
+/*uvodni text*/
+
+.uvod1 {
+    margin-top: 100px;
+    text-align: center;
+    font-size: 25px;
+    color: rgb(255, 255, 255);
+}
+
+.uvod2 {
+    margin-top: 10px;
+    text-align: center;
+    font-size: 25px;
+    color: rgb(255, 255, 255);
+}
+
+/* KONEC uvodni text KONEC */
+
+/*  spodni tlacitka  */
+
+.return {
+    display: flex;
+    width: 70%;
+    margin: 0 auto;
+    text-align: center;
+    margin-top: 25px;
+    margin-bottom: 50px;
+    font-size: 25px;
+    justify-content: center;
+
+    background-color: red;
+    color: white;
+
+}
+
+.return2 {
+    display: block;
+    width: fit-content;
+    margin: 30px auto;
+    padding: 15px 40px;
+    font-size: 25px;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 10px;
+    border: 2px solid black;
+    background-color: rgb(254, 159, 7);
+    color: black;
+}
+
+
+.return, .next {
+    display: inline-block;
+    width: auto;
+    margin: 0;
+    padding: 15px 40px;
+    font-size: 25px;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 10px;
+    border: 2px solid black;
+}
+
+.next {
+    background-color: white;
+    color: black;
+}
+
+.spodnitlacitka {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+/* half life */
+.half-life_image{
+    display: flex;
+    gap: 125px;
+    margin-left: 100px;
+    margin-top: 200px;
+
+}
+.half-life_image img {
+    width: 300px;
+    height: auto;
+    width: 375px;
+    height: 516px;
+}
+
+.half-life_logo {
+    margin-top: 400px;
+    margin-left: 50px;
+    
+}
+
+.hla {
+    display: block;
+    margin: 20px auto 0;
+    height: 600px;
+    width: auto;
+    margin-top: 50px;
+}
+
+.hl2 {
+    display: block;
+    margin: 20px auto 0;
+    height: 600px;
+    width: auto;
+    margin-top: 50px;
+}
+
+
+/* 1 TEXT & OBRÁZEK - ZAROVNÁNÍ 1 */
+.obraztext1 {
+    width: 70%;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.obraztext1 p {
+    font-size: 25px;
+    line-height: 1.5;
+    text-align: justify;
+}
+
+.obraztext1 img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+/* 2 TEXT & OBRÁZEK - ZAROVNÁNÍ 2 */
+
+.obraztext2 {
+    width: 70%;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.obraztext2 p {
+    font-size: 25px;
+    line-height: 1.5;
+    text-align: justify;
+}
+
+.obraztext2 img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+/* 3 TEXT & OBRÁZEK - ZAROVNÁNÍ 3 */
+
+.obraztext3 {
+    width: 70%;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.obraztext3 p {
+    font-size: 25px;
+    line-height: 1.5;
+    text-align: justify;
+}
+
+.obraztext3 img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+
+/* half life TEXT */
+
+.hl_text1 {
+    font-size: 25px;
+    margin-top: 100px;
+    text-align: center;
+    color: rgb(0, 0, 0);
+
+}
+
+.hl_text2 {
+
+    margin-top: 40px;
+    text-align: center;
+
+}
+
+.hl_text3 {
+
+    border: 2px solid rgb(0, 0, 0);
+    padding: 25px;
+    margin: 50px auto;
+    width: 90%;
+    box-sizing: border-box;
+    background-color: rgba(0, 0, 0, 0.9);
+    border-radius: 12px;
+    text-align: center;
+    color: rgb(255, 255, 255);
+}
+
+
+
+/* homepage logo*/
+.logo {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+}
+
+.logo img {
+    width: 100px;
+    height: auto;
+    cursor: pointer;
+}
+
+
+/* gta4*/
+
+.gta4image {
+    margin-top: 125px;
+
+}
+.gta4image img {
+    width: 375px;
+    height: 516px;
+    margin-left: 1030px;
+}
+
+
+/* rdr2 */
+
+.rdr2image {
+    margin-top: 125px;
+
+}
+.rdr2image img {
+    width: 375px;
+    height: 516px;
+    margin-left: 50px;
+}
+
+.tf2image {
+     margin-top: 125px;
+
+
+
+}
+
+.tf2image img {
+    width: 375px;
+    height: 516px;
+    margin-left: 1030px;
+}
+
+/* tabulka rankingu */
+
+.ranking {
+    width: 500px;
+    margin: 50px auto;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+.ranking th,
+.ranking td {
+    border: 2px solid white;
+    padding: 15px;
+    font-size: 20px;
+}
+
+.ranking th {
+    background-color: rgba(0, 0, 0, 0.9);
+    color: white;
+}
+
+.ranking td {
+    background-color: rgba(0, 0, 0, 0.9);
+    color: white;
+}
+
+/* pozadí podstránek */
+
+.rdr_bg {
+    background-image: url("images/rdr_bg.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.gta_bg {
+    background-image: url("images/gta_bg.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.hl_bg {
+    background-image: url("images/hl_bg.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.tf_bg {
+    background-image: url("images/tf_bg.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+
+
+/* legalita */
+
+.paticka {
+    background-color: rgba(0, 0, 0, 0.9);
+    color: white;
+    text-align: center;
+    padding: 30px 50px;
+    margin-top: 80px;
+    border-top: 2px solid white;
+    font-size: 15px;
+}
+
+.paticka h3 {
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.paticka p {
+    max-width: 900px;
+    margin: 15px auto;
+}
+
+.copyright {
+    border-top: 1px solid gray;
+    padding-top: 15px;
+    margin-top: 25px !important;
+    font-size: 13px;
+    color: #aaaaaa;
+}
